@@ -479,6 +479,12 @@
         "quote_unit_adjusted": "1",
         "rate": 4.4206,
         "source_date": "2026-12-01"
+      },
+      "2027-01-01": {
+        "pair": "AUD/CNY",
+        "quote_unit_adjusted": "1",
+        "rate": 4.3204,
+        "source_date": "2026-12-18"
       }
     },
     "CAD": {
@@ -769,6 +775,12 @@
         "quote_unit_adjusted": "1",
         "rate": 4.6788,
         "source_date": "2026-12-01"
+      },
+      "2027-01-01": {
+        "pair": "CAD/CNY",
+        "quote_unit_adjusted": "1",
+        "rate": 4.6413,
+        "source_date": "2026-12-18"
       }
     },
     "CHF": {
@@ -1059,6 +1071,12 @@
         "quote_unit_adjusted": "1",
         "rate": 7.9502,
         "source_date": "2026-12-01"
+      },
+      "2027-01-01": {
+        "pair": "CHF/CNY",
+        "quote_unit_adjusted": "1",
+        "rate": 7.73,
+        "source_date": "2026-12-18"
       }
     },
     "CNY": {
@@ -1658,6 +1676,12 @@
         "quote_unit_adjusted": "1",
         "rate": 7.276,
         "source_date": "2026-12-01"
+      },
+      "2027-01-01": {
+        "pair": "EUR/CNY",
+        "quote_unit_adjusted": "1",
+        "rate": 7.1905,
+        "source_date": "2026-12-18"
       }
     },
     "GBP": {
@@ -1948,6 +1972,12 @@
         "quote_unit_adjusted": "1",
         "rate": 8.718,
         "source_date": "2026-12-01"
+      },
+      "2027-01-01": {
+        "pair": "GBP/CNY",
+        "quote_unit_adjusted": "1",
+        "rate": 8.5711,
+        "source_date": "2026-12-18"
       }
     },
     "HKD": {
@@ -2238,6 +2268,12 @@
         "quote_unit_adjusted": "1",
         "rate": 0.85603,
         "source_date": "2026-12-01"
+      },
+      "2027-01-01": {
+        "pair": "HKD/CNY",
+        "quote_unit_adjusted": "1",
+        "rate": 0.85591,
+        "source_date": "2026-12-18"
       }
     },
     "HUF": {},
@@ -2535,6 +2571,12 @@
         "quote_unit_adjusted": "1",
         "rate": 3.6274,
         "source_date": "2026-12-01"
+      },
+      "2027-01-01": {
+        "pair": "NZD/CNY",
+        "quote_unit_adjusted": "1",
+        "rate": 3.5831,
+        "source_date": "2026-12-18"
       }
     },
     "PLN": {},
@@ -2829,6 +2871,12 @@
         "quote_unit_adjusted": "1",
         "rate": 5.1793,
         "source_date": "2026-12-01"
+      },
+      "2027-01-01": {
+        "pair": "SGD/CNY",
+        "quote_unit_adjusted": "1",
+        "rate": 5.1517,
+        "source_date": "2026-12-18"
       }
     },
     "THB": {},
@@ -3121,11 +3169,17 @@
         "quote_unit_adjusted": "1",
         "rate": 6.7069,
         "source_date": "2026-12-01"
+      },
+      "2027-01-01": {
+        "pair": "USD/CNY",
+        "quote_unit_adjusted": "1",
+        "rate": 6.706,
+        "source_date": "2026-12-18"
       }
     },
     "ZAR": {}
   },
   "rule": "For each currency and report month, use the RMB central parity rate on the first calendar day of the month; if unavailable, use the latest trading day before that date. Rates are stored as CNY per 1 unit of foreign currency.",
   "source": "ChinaMoney/CFETS RMB central parity rate",
-  "updated_at": "2026-12-17T08:40:22Z"
+  "updated_at": "2026-12-18T08:34:11Z"
 }
